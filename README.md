@@ -137,6 +137,4 @@ percentile intervals from resampling women.
 | Heuristic solvers | 1-30 |
 | Resampling intervals in the tables | 1 |
 
-## License
 
-No license file is included yet; it will be chosen by the authors.
