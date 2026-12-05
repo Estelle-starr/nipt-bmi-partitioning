@@ -1,0 +1,11 @@
+# Python 3.13 (tested with 3.13.9). Versions used to produce the results reported in the paper:
+numpy==2.2.6
+scipy==1.16.3
+scikit-learn==1.7.2
+pandas==2.3.3
+joblib==1.5.2
+matplotlib==3.10.7
+statsmodels==0.14.6
+openpyxl==3.1.5
+# optional, for running the tests with pytest (they also run as a plain script)
+pytest==9.1.1
